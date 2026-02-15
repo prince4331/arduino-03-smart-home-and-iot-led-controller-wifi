@@ -1,0 +1,4 @@
+﻿Title: LED Controller Wi-Fi
+Overview: SoftAP web server controlling three LEDs with styled buttons and live state feedback.
+Hardware: ESP8266 NodeMCU, RGB LED or discrete LEDs with resistors.
+Notes: Modify the HTML palette to match your enclosure or LED colors.
